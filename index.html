@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="NutriRobles — nutrición inteligente y recetas saludables en tu móvil. Planes semanales, listas de compra y seguimiento de hábitos.">
+  <title>NutriRobles — Nutrición y recetas saludables</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#inicio">Saltar al contenido</a>
+
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a class="logo" href="#inicio" data-scroll-target="inicio">
+        <img src="images/logo-nutrirobles.svg" alt="" width="40" height="40" role="presentation">
+        <span>NutriRobles</span>
+      </a>
+
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Abrir menú de navegación">
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Principal">
+        <ul class="nav-list">
+          <li><a href="#inicio" class="nav-link" data-scroll-target="inicio">Inicio</a></li>
+          <li><a href="#funcionalidades" class="nav-link" data-scroll-target="funcionalidades">Funcionalidades</a></li>
+          <li><a href="#como-funciona" class="nav-link" data-scroll-target="como-funciona">Cómo funciona</a></li>
+          <li><a href="#app" class="nav-link" data-scroll-target="app">La app</a></li>
+          <li><a href="#descarga" class="nav-link nav-link--cta" data-scroll-target="descarga">Descargar</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section-animate" id="inicio" aria-labelledby="hero-title">
+      <div class="hero__content">
+        <p class="hero__badge reveal">Nutrición que encaja en tu día a día</p>
+        <h1 class="hero__title reveal" id="hero-title">NutriRobles</h1>
+        <p class="hero__lead reveal">
+          Planes de comida, recetas equilibradas y listas de compra en un solo lugar.
+          Menos estrés en la cocina y más hábitos que te mantienen sano.
+        </p>
+        <div class="hero__actions reveal">
+          <a href="#descarga" class="btn btn--primary" data-scroll-target="descarga">Descargar la app</a>
+          <a href="#funcionalidades" class="btn btn--ghost" data-scroll-target="funcionalidades">Ver funcionalidades</a>
+        </div>
+      </div>
+      <div class="hero__visual reveal" aria-hidden="true">
+        <img src="images/hero-plato.svg" alt="" width="420" height="360" loading="eager">
+      </div>
+    </section>
+
+    <section class="section section--alt section-animate" id="funcionalidades" aria-labelledby="features-title">
+      <div class="container">
+        <header class="section__header reveal">
+          <h2 class="section__title" id="features-title">Todo lo que necesitas para comer mejor</h2>
+          <p class="section__intro">
+            Diseñada para quienes quieren cuidarse sin complicarse: objetivos claros, recetas ricas y seguimiento sin obsesionarse.
+          </p>
+        </header>
+
+        <ul class="feature-grid">
+          <li class="feature-card reveal">
+            <img class="feature-card__icon" src="images/icon-calendario.svg" alt="" width="56" height="56" role="presentation">
+            <h3 class="feature-card__title">Plan semanal inteligente</h3>
+            <p class="feature-card__text">Propuestas de menú según tus calorías, preferencias y tiempo disponible cada día.</p>
+          </li>
+          <li class="feature-card reveal">
+            <img class="feature-card__icon" src="images/icon-recetas.svg" alt="" width="56" height="56" role="presentation">
+            <h3 class="feature-card__title">Recetas con filtros útiles</h3>
+            <p class="feature-card__text">Filtra por tiempo de cocción, macros, vegano, sin gluten, bajo en sodio y más.</p>
+          </li>
+          <li class="feature-card reveal">
+            <img class="feature-card__icon" src="images/icon-lista.svg" alt="" width="56" height="56" role="presentation">
+            <h3 class="feature-card__title">Lista de compra automática</h3>
+            <p class="feature-card__text">Agrupa ingredientes por pasillo y marca lo que ya tienes en despensa.</p>
+          </li>
+          <li class="feature-card reveal">
+            <img class="feature-card__icon" src="images/icon-macros.svg" alt="" width="56" height="56" role="presentation">
+            <h3 class="feature-card__title">Registro rápido y macros</h3>
+            <p class="feature-card__text">Anota comidas en segundos, hidratación y un resumen diario de proteínas, grasas e hidratos.</p>
+          </li>
+          <li class="feature-card reveal">
+            <img class="feature-card__icon" src="images/icon-info.svg" alt="" width="56" height="56" role="presentation">
+            <h3 class="feature-card__title">Información nutricional clara</h3>
+            <p class="feature-card__text">Porciones, equivalencias y consejos para equilibrar el plato sin ser nutricionista.</p>
+          </li>
+          <li class="feature-card reveal">
+            <img class="feature-card__icon" src="images/icon-batch.svg" alt="" width="56" height="56" role="presentation">
+            <h3 class="feature-card__title">Modo meal prep</h3>
+            <p class="feature-card__text">Prepara varias raciones el fin de semana con guías paso a paso y conservación segura.</p>
+          </li>
+          <li class="feature-card reveal">
+            <img class="feature-card__icon" src="images/icon-habitos.svg" alt="" width="56" height="56" role="presentation">
+            <h3 class="feature-card__title">Hábitos y recordatorios</h3>
+            <p class="feature-card__text">Recordatorios suaves para agua, verdura y horarios de comida adaptados a tu rutina.</p>
+          </li>
+          <li class="feature-card reveal">
+            <img class="feature-card__icon" src="images/icon-resumen.svg" alt="" width="56" height="56" role="presentation">
+            <h3 class="feature-card__title">Resumen y exportación</h3>
+            <p class="feature-card__text">Vista semanal de tu progreso y exportación del resumen para compartir con tu profesional de salud.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section-animate" id="como-funciona" aria-labelledby="steps-title">
+      <div class="container">
+        <header class="section__header reveal">
+          <h2 class="section__title" id="steps-title">Cómo funciona</h2>
+          <p class="section__intro">Tres pasos para pasar de la intención al plato.</p>
+        </header>
+
+        <ol class="steps">
+          <li class="steps__item reveal">
+            <span class="steps__num" aria-hidden="true">1</span>
+            <div class="steps__body">
+              <h3 class="steps__title">Cuenta tu perfil</h3>
+              <p class="steps__text">Objetivo (mantener peso, ganar músculo, más energía…), restricciones y nivel de cocina.</p>
+            </div>
+          </li>
+          <li class="steps__item reveal">
+            <span class="steps__num" aria-hidden="true">2</span>
+            <div class="steps__body">
+              <h3 class="steps__title">Recibe plan y recetas</h3>
+              <p class="steps__text">Un plan semanal ajustable con recetas paso a paso y lista de compra lista para el supermercado.</p>
+            </div>
+          </li>
+          <li class="steps__item reveal">
+            <span class="steps__num" aria-hidden="true">3</span>
+            <div class="steps__body">
+              <h3 class="steps__title">Cocina y haz seguimiento</h3>
+              <p class="steps__text">Marca comidas, hidratación y hábitos; la app aprende de tus preferencias para sugerir mejor la próxima semana.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section section--alt section-animate" id="app" aria-labelledby="app-title">
+      <div class="container app-showcase">
+        <header class="section__header reveal">
+          <h2 class="section__title" id="app-title">Así se ve en tu móvil</h2>
+          <p class="section__intro">Interfaz clara para cocinar con las manos ocupadas y decidir rápido qué comer.</p>
+        </header>
+
+        <div class="phone-mockup reveal" aria-label="Vista previa de la aplicación NutriRobles">
+          <div class="phone-mockup__frame">
+            <div class="phone-mockup__notch" aria-hidden="true"></div>
+            <div class="phone-mockup__screen">
+              <img src="images/app-screen.svg" alt="Pantalla de ejemplo: resumen del día con calorías, receta sugerida y recordatorio de agua" width="280" height="560" loading="lazy">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section cta-section section-animate" id="descarga" aria-labelledby="cta-title">
+      <div class="container cta-section__inner reveal">
+        <h2 class="cta-section__title" id="cta-title">Empieza hoy con NutriRobles</h2>
+        <p class="cta-section__text">Disponible pronto en iOS y Android. Los enlaces siguientes son de demostración.</p>
+        <div class="store-badges">
+          <a href="#" class="store-badge store-badge--apple" aria-label="Descargar en App Store (demo, enlace no activo)">
+            <span class="store-badge__label">App Store</span>
+          </a>
+          <a href="#" class="store-badge store-badge--google" aria-label="Descargar en Google Play (demo, enlace no activo)">
+            <span class="store-badge__label">Google Play</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a class="logo logo--footer" href="#inicio" data-scroll-target="inicio">
+          <img src="images/logo-nutrirobles.svg" alt="" width="36" height="36" role="presentation">
+          <span>NutriRobles</span>
+        </a>
+        <p class="footer__tagline">Comer bien, sin complicarte la vida.</p>
+      </div>
+      <nav class="footer__nav" aria-label="Pie de página">
+        <a href="#">Privacidad</a>
+        <a href="#">Términos</a>
+        <a href="#">Contacto</a>
+      </nav>
+    </div>
+    <p class="footer__copy"><small>© 2026 NutriRobles. Proyecto de demostración. Ilustraciones SVG propias.</small></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
